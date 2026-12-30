@@ -1,0 +1,28 @@
+# Allowlist of feeds for the weekly security news digest.
+# Only these are read. Add or remove lines here, nowhere else.
+# checked: date the feed URL was confirmed to work (blank = confirm on first run).
+days: 7               # how far back to look
+max_per_feed: 15      # newest items kept per feed
+summary_chars: 600    # feed summaries are cut to this length
+
+feeds:
+  - name: NCSC (UK)
+    url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+    why: UK guidance, alerts, policy. Primary source.
+    checked: 2026-12-18
+  - name: The Record
+    url: https://therecord.media/feed
+    why: Policy, regulation and nation-state news, well sourced.
+    checked: 2026-12-18
+  - name: Dark Reading
+    url: https://www.darkreading.com/rss.xml
+    why: Practitioner-facing industry news.
+    checked: 2026-12-18
+  - name: CISA advisories (US)
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+    why: Exploited vulnerabilities and advisories. Primary source.
+    checked:
+  - name: Infosecurity Magazine
+    url: https://www.infosecurity-magazine.com/rss/news/
+    why: UK-based trade news, events circuit.
+    checked:

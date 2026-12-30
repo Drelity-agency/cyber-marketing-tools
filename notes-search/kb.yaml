@@ -1,0 +1,11 @@
+# Settings for the notes search. By default it reads the made-up notes in example-workspace.
+# vault: "~/path/to/your/notes"
+folders: ["market", "brand"]
+skip: ["_templates", "README.md"]
+ollama_url: "http://localhost:11434"
+embed_model: "nomic-embed-text"
+chat_model: "qwen3.6:35b-a3b"
+num_ctx: 32768
+top_k: 6            # sections given to the model per question
+max_words: 350      # longer sections are split at paragraphs
+index_dir: "~/.kb"  # the index lives outside this folder

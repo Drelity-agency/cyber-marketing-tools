@@ -1,0 +1,23 @@
+# What the outreach may say. Edit here, not in the script.
+# Facts about the sender. Three short examples: my full list of approved claims isn't published.
+claims:
+  V-01: Drelity is a cybersecurity marketing consultancy.
+  V-02: A Drelity call is 30 minutes.
+  P-01: "My view: good marketing is aligned with the product, with the buyer and with reality."
+fit:      # fewer than 2 yes answers = not your usual client
+  - Are they small, with a few deals and room to move quickly?
+  - Is nobody there doing marketing?
+  - Would the founder be the one who signs?
+max_body_words: 120
+max_subject_chars: 50
+never_say:   # pattern: why
+  '\b(guarantee\w*|proven|boost\w*|doubl\w+|skyrocket\w*|increase[ds]? your|results? (?:for|like))\b': promises or implies a result
+  '\b(outage|breach\w*|hacked|incident|attack(?:ed|s)?)\b': trades on bad news
+  '\b(urgent|last chance|act now|limited|before it''s too late|just bumping|circling back|quick (?:call|chat|question))\b': pushes or fakes familiarity
+  '\b(noticed you|saw that you|your profile|your post|stalk\w*)\b': sounds like you've been watching a person
+subject_never: '(?i)^\s*(re|fwd?)\s*:'
+# Added by code to every email, so a model can't forget it. ICO: say who you are and give a way to opt out.
+footer: |-
+  Maria Alexandre
+  Drelity, drelity.com
+  If this isn't useful, tell me and I won't write again.

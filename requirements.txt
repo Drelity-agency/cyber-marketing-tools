@@ -1,0 +1,5 @@
+pyyaml
+presidio-analyzer   # anonymiser
+pypdf               # anonymiser, for PDFs
+cryptography        # anonymiser, for encrypted PDFs
+mcp>=2,<3           # notes search, only for the MCP server

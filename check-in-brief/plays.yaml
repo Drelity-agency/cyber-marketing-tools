@@ -1,0 +1,29 @@
+# Which kind of talking point is allowed, and which offers may be mentioned.
+# Code reads this file and decides. The model only words the point.
+# The offers and day counts here are made up. My real ones aren't published.
+stale_fact_days: 90        # older VERIFIED/EXPERIENCE lines get a "re-check" mark
+contact_gap_days: 28       # active client not spoken to for longer = attention
+renewal_window_days: 45    # renewal this close = say so at the top
+max_ideas: 2               # ideas from competitor pages per brief
+expansion_from_day: 45     # no expansion talk before this day of the engagement
+
+# Next offers that make sense after each offer.
+next_offers:
+  Starter Audit: [Starter Kit, Sales Coaching]
+  Starter Kit: [Sales Coaching]
+  Sales Coaching: [Coaching + Campaign]
+  Coaching + Campaign: []
+
+# What each offer is, so the model doesn't mistake it for the account's own work.
+offer_meanings:
+  Starter Audit: "A review of the account's marketing. It is NOT a security audit."
+  Starter Kit: "Sales material written for the account to use."
+  Sales Coaching: "A regular call about the account's sales."
+  Coaching + Campaign: "Sales Coaching plus a marketing campaign."
+
+plays:
+  discovery: "Prospect. Suggest one open question about how they sell today. Do not recommend an offer: Maria decides that."
+  fix-first: "Something is open or the client has gone quiet. The point must deal with that. No selling, no referral ask."
+  adoption: "Help them get value from what they already bought. No selling."
+  expansion: "Suggest raising ONE of the allowed offers, tied to something they said or did."
+  referral: "Finished client. Point Maria to the specific good moment she could mention if she asks for a referral or testimonial. Do not write the ask: that stays personal."

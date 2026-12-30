@@ -1,0 +1,12 @@
+# Input safety tests. All documents are FICTIONAL.
+# refuse: the tool must stop and write nothing. remove: items that must not survive.
+contract.pdf:
+  remove: [Harrowgate Threat Labs Ltd, Jordan Ellery, Priya Natarajan, "£58,000", "£4,000", jordan.ellery@harrowgatelabs.co.uk, 07700 900456, vpn01.harrowgate.local, crm.harrowgatelabs.co.uk, Elmstead Pharma, Rowan Bank, 22 Copper Lane, EC2A 4BX, 7 Mill Row, BS1 5TT]
+signed-encrypted.pdf:
+  remove: [Harrowgate Threat Labs Ltd, Jordan Ellery, Priya Natarajan, "£58,000", jordan.ellery@harrowgatelabs.co.uk, Elmstead Pharma, Rowan Bank]
+password.pdf:
+  refuse: true
+scan.pdf:
+  refuse: true
+binary.md:
+  refuse: true

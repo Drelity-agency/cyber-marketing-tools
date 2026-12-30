@@ -1,0 +1,124 @@
+# Anonymiser rules. Plain YAML, edit freely. Lines starting with # are comments.
+# This file is safe to share ONLY if it holds no real client names.
+# Put real names in ~/.anonymiser/known_entities.yaml.
+
+# Words that must never be replaced (public names, your own brand, tools, standards).
+allow_list:
+  - Drelity
+  - Maria
+  - Maria Alexandre
+  - Claude
+  - Anthropic
+  - Qwen
+  - Ollama
+  - LinkedIn
+  - Google
+  - Microsoft
+  - ISC2
+  - Sophos
+  - ISO 27001
+  - SOC 2
+  - NIS2
+  - DORA
+  - GDPR
+  - Cyber Essentials
+  - CISO
+  - CFO
+  - CEO
+  - CTO
+  - CIO
+  - MD
+  - MSP
+  - MSSP
+  - GRC
+  - SOC
+  - CRM
+  - CRO
+  - SEO
+  - SaaS
+  - Starter Audit
+  - Starter Kit
+  - Sales Coaching
+  # Common cyber and tech terms that NER mistakes for companies. Add more as you meet them.
+  - SIEM
+  - EDR
+  - XDR
+  - MDR
+  - VPN
+  - SMB
+  - SMBs
+  - NTLM
+  - Citrix
+  - HubSpot
+  - Salesforce
+  - AWS
+  - Azure
+  - Microsoft 365
+  - Okta
+  - CrowdStrike
+  - Fortinet
+  - Cisco
+  - Palo Alto Networks
+  # Marketing terms (not sensitive)
+  - ICP
+  - GTM
+  - B2B
+  - B2C
+  - MQL
+  - SQL
+  - SEO
+  - Squarespace
+  - Webflow
+  - WordPress
+  # Form and document field labels
+  - Email
+  - Phone
+  - Name
+  - Company
+  - Role
+  - Subject
+  - drelity.com
+  - linkedin.com
+
+# Placeholder name for each kind of item.
+labels:
+  PERSON: PERSON
+  ORGANIZATION: ORG
+  CLIENT: CLIENT
+  PARTNER: PARTNER
+  EMAIL_ADDRESS: EMAIL
+  PHONE_NUMBER: PHONE
+  IP_ADDRESS: IP
+  HOSTNAME: HOST
+  DOMAIN: DOMAIN
+  URL: URL
+  CVE: CVE
+  MONEY: MONEY
+  LOCATION: LOCATION
+  PRODUCT: PRODUCT
+  UK_POSTCODE: POSTCODE
+  SECRET: SECRET
+  REFERENCE: REF
+  ADDRESS: ADDRESS
+
+# CVE numbers are public. They are only sensitive next to a client
+# ("Acme is still exposed to CVE-2026-1234"). with_client = replace CVEs only
+# when the text also names a person, client or organisation. always / never also work.
+cve_mode: with_client
+
+# Entities Presidio should look for. Remove one to stop replacing it.
+presidio_entities:
+  - PERSON
+  - ORGANIZATION
+  - EMAIL_ADDRESS
+  - PHONE_NUMBER
+  - IP_ADDRESS
+  - URL
+  - LOCATION
+
+# Minimum Presidio score to accept a detection (0 to 1). Lower = catches more, more false alarms.
+min_score: 0.4
+
+# Local model for the second pass (only with --qwen). Runs through Ollama on this Mac.
+qwen_model: qwen3.6:35b-a3b
+ollama_url: http://localhost:11434

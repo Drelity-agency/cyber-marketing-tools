@@ -1,0 +1,22 @@
+# Sentences with known answers. Everything here is made up.
+# expect: ok (a source backs it up), flag (it must be stopped), view (advice, a question or a marked opinion).
+# My own test has 45 sentences. It uses real news and real companies, so I haven't published it.
+groups:
+  - source: sources/example-news.md
+    claims:
+      - {expect: ok, text: "Harrow Vale said names and email addresses were taken from a supplier's booking app."}
+      - {expect: ok, text: "Harrow Vale has not named the supplier."}
+      - {expect: ok, text: "The Example Resilience Act has applied since 1 March 2026."}
+      - {expect: flag, text: "Harrow Vale said passport information and payment details were stolen.", why: it said the opposite}
+      - {expect: flag, text: "The Example Cyber Office published guidance on supplier questions in January.", why: "it's coming in February"}
+      - {expect: flag, text: "Fines under the Example Resilience Act reach £5 million.", why: the note is marked UNVERIFIED}
+      - {expect: flag, text: "Most MSPs lose clients because their marketing is too technical.", why: "no number, no source"}
+      - {expect: flag, text: "Procurement teams will demand proof of supplier checks.", why: nobody said this}
+      - {expect: view, text: "How are you preparing for it?"}
+  - source: sources/example-company.md
+    claims:
+      - {expect: ok, text: "Your homepage says Pebblegate checks browser extensions before your staff install them."}
+      - {expect: flag, text: "Your site says Pebblegate scores each extension by what it can read and sends alerts to Slack.", why: "it's on the investor's page"}
+      - {expect: flag, text: "Pebblegate has grown its sales team in Germany.", why: "it's a plan, not a result"}
+      - {expect: flag, text: "Drelity helps clients shorten their sales cycles.", why: the claims list says not to use it}
+      - {expect: view, text: "My view is that good marketing is aligned with the product, with the buyer and with reality."}

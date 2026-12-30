@@ -1,0 +1,11 @@
+# Test questions for the made-up notes. expect = part of the path of a note that answers it.
+- q: Is an MSP with 60 staff covered by the Example Resilience Act?
+  expect: ["regulations/example-resilience-act"]
+- q: How quickly does a serious incident have to be reported?
+  expect: ["regulations/example-resilience-act"]
+- q: Why would a founder hire someone part-time instead?
+  expect: ["competitors/part-time-marketer", "battlecards/vs-fractional"]
+- q: What does a part-time marketer cost per day?
+  expect: ["competitors/part-time-marketer"]
+- q: What happens after demos go well?
+  expect: ["segments/early-stage-vendor"]

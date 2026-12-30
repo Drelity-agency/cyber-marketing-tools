@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+known_entities.yaml
+*.anon.md
+*.restored.md
+tests/results*
+example-workspace/inbox/*
+!example-workspace/inbox/.gitkeep
+example-workspace/logs/*
+!example-workspace/logs/activity-log.md
+account-outreach/accounts/

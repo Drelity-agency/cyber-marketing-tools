@@ -1,0 +1,77 @@
+# Rules the checker enforces in code. Edit here.
+# Matching is case-insensitive, whole words/phrases.
+items_required: 5
+banned:
+  - revolutionary
+  - game-changing
+  - next-gen
+  - cutting-edge
+  - groundbreaking
+  - robust
+  - seamless
+  - vibrant
+  - boasts
+  - renowned
+  - showcasing
+  - unparalleled
+  - diverse array
+  - commitment to
+  - secure by design
+  - not a matter of if
+  - don't be the next
+  - in today's threat landscape
+  - ever-evolving
+  - stands as
+  - serves as
+  - testament to
+  - pivotal
+  - underscores
+  - marks a shift
+  - turning point
+  - evolving landscape
+  - deeply rooted
+  - highlighting
+  - underscoring
+  - emphasising
+  - fostering
+  - leveraging
+  - moreover
+  - furthermore
+  - it's important to note
+  - at the end of the day
+  - when it comes to
+  - navigate the complexities
+  - unlock the potential
+  - delve
+  - tapestry
+  - intricate
+  - meticulous
+  - interplay
+  - it's not just
+  - isn't just
+  - not only does
+  - whether you're
+# Fear and absolute claims: warnings, for me to judge.
+absolute:
+  - always
+  - never
+  - guarantee
+  - guaranteed
+  - 100%
+  - fully secure
+  - bulletproof
+  - every company
+  - nobody is safe
+fear:
+  - catastrophic
+  - devastating
+  - wake-up call
+  - ticking time bomb
+  - could be next
+# Joke openers on serious news (warning).
+tone:
+  - I interrupt
+  - plot twist
+  - fun fact
+  - breaking news
+  - in case you missed it

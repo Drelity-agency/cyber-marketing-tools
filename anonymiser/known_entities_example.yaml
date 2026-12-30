@@ -1,0 +1,9 @@
+# Copy this file to ~/.anonymiser/known_entities.yaml and put REAL names there.
+# That folder is outside this one, so real client names never reach git or an agent's memory.
+# Every name here is always replaced, even when Presidio and Qwen miss it.
+CLIENT:
+  - Northgate Secure
+PARTNER:
+  - Example Distribution Ltd
+PERSON: []
+PRODUCT: []
